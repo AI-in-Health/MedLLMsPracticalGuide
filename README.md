@@ -379,6 +379,8 @@ This survey aims to provide insights into the opportunities and challenges of LL
 <img src="img/Medical_LLM_Application.png" width="800px">
 </div>
 
+* **Sully M1** is a clinical language model available through an OpenAI-compatible API. [[API]](https://www.sully.ai/api)
+
 ### Retrieval-augmented Generation
 * [**Arxiv, 2024**] Medical Graph RAG: Towards Safe Medical Large Language Model via Graph Retrieval-Augmented Generation. [paper](https://arxiv.org/pdf/2408.04187v1)
 * [**NEJM AI, 2024**] GPT-4 for Information Retrieval and Comparison of Medical Oncology Guidelines. [paper](https://ai.nejm.org/doi/abs/10.1056/AIcs2300235)
@@ -387,6 +389,7 @@ This survey aims to provide insights into the opportunities and challenges of LL
 
 ### Medical Decision-Making
 * [**NeurIPS, 2026**] **Manana**: Teaching LLMs to Recommend and Defer in Underrepresented Epilepsy Care. [paper](https://arxiv.org/abs/2606.31036) [code](https://github.com/roychowdhuryresearch/Manana)
+* [**Arxiv, 2025**] Second Opinion Matters: Towards Adaptive Clinical AI via the Consensus of Expert Model Ensemble. [[paper]](https://arxiv.org/abs/2505.23075)
 * [**NAACL Findings, 2024**] Identifying Self-Disclosures of Use, Misuse and Addiction in Community-based Social Media Posts. [paper](https://arxiv.org/abs/2311.09066) [code](https://github.com/yangalan123/OpioidID)
 * [**Nature, 2023**] **NYUTron** Health system-scale language models are all-purpose prediction engines [paper](https://www.nature.com/articles/s41586-023-06160-y)
 * [**Arxiv, 2023**] Leveraging a medical knowledge graph into large language models for diagnosis prediction. [paper](https://arxiv.org/abs/2308.14321)
@@ -462,6 +465,7 @@ This survey aims to provide insights into the opportunities and challenges of LL
 
 ### Lack of Evaluation Benchmarks and Metrics
 * [**EMNLP, 2026**] GPAgentBench-2K: Benchmarking Large Language Model Agents in Complex Clinical Action Space. [[paper]](https://aclanthology.org/2026.emnlp-main.644.pdf) [[code]](https://github.com/jianing-lab/GPAgentBench)
+* [**Arxiv, 2026.07**] MedFailBench: A Clinician-Built Open-Source Benchmark for Medical AI Safety Boundary Inspection [Paper](https://arxiv.org/abs/2607.15166) [Code](https://github.com/goktugozkanmd/medical-ai-failure-atlas)
 * [**Arxiv, 2025.06**] LLMEval-Med: A Real-world Clinical Benchmark for Medical LLMs with Physician Validation [Paper](https://arxiv.org/pdf/2506.04078) [Code](https://github.com/llmeval/LLMEval-Med)
 * [**Arxiv, 2025.05**] HealthBench: Evaluating Large Language Models Towards Improved Human Health [Paper](https://arxiv.org/pdf/2505.08775) [Code](https://github.com/openai/simple-evals)
 * [**Blog, 2024.11**] SymptomCheck Bench. [blog](https://medask.tech/blogs/introducing-symptomcheck-bench/) [code](https://github.com/medaks/symptomcheck-bench)
