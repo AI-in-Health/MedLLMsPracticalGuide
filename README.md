@@ -499,6 +499,7 @@ This survey aims to provide insights into the opportunities and challenges of LL
 
 
 ### Ethical, Legal, and Safety Concerns
+* [**IEEE IoT-J, 2026**] SAFE-T: A Survey and Framework for Trustworthy Healthcare AI Agents in the Internet of Medical Things. [paper](https://doi.org/10.1109/JIOT.2026.3756010) [project](https://github.com/Yangxinyee/awesome-trustworthy-healthcare-agents)
 * [**Arxiv, 2023.10**] A Survey of Large Language Models for Healthcare: from Data, Technology, and Applications to Accountability and Ethics. [paper](https://arxiv.org/abs/2310.05694)
 * [**Arxiv, 2023.8**] "Do Anything Now": Characterizing and Evaluating In-The-Wild Jailbreak Prompts on Large Language Models. [paper](https://arxiv.org/abs/2308.03825) [code](https://github.com/verazuo/jailbreak_llms)
 * [**NeurIPS, 2023.7**] Jailbroken: How does llm safety training fail?. [paper](https://arxiv.org/abs/2307.02483)
