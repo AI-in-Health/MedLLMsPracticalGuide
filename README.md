@@ -388,6 +388,7 @@ This survey aims to provide insights into the opportunities and challenges of LL
 * [**JASN, 2023**] Retrieve, Summarize, and Verify: How Will ChatGPT Affect Information Seeking from the Medical Literature? [paper](https://journals.lww.com/jasn/fulltext/2023/08000/retrieve,_summarize,_and_verify__how_will_chatgpt.4.aspx)
 
 ### Medical Decision-Making
+* [**GitHub, 2026.12**] **Open Medical Reasoning**: CC-BY-4.0 declarative neuro-symbolic clinical KnowledgeModules (Datalog decision rules, half-open lab intervals, clinical formulas, and a 34,658-triple WHO ATC drug-drug interaction RDF/SKOS ontology) for deterministic offline clinical protocol execution and MCP inspection. [[code]](https://github.com/neurosymbolic-ai/open-medical-reasoning) [[paper]](https://arxiv.org/abs/2612.11826)
 * [**NeurIPS, 2026**] **Manana**: Teaching LLMs to Recommend and Defer in Underrepresented Epilepsy Care. [paper](https://arxiv.org/abs/2606.31036) [code](https://github.com/roychowdhuryresearch/Manana)
 * [**Arxiv, 2025**] Second Opinion Matters: Towards Adaptive Clinical AI via the Consensus of Expert Model Ensemble. [[paper]](https://arxiv.org/abs/2505.23075)
 * [**NAACL Findings, 2024**] Identifying Self-Disclosures of Use, Misuse and Addiction in Community-based Social Media Posts. [paper](https://arxiv.org/abs/2311.09066) [code](https://github.com/yangalan123/OpioidID)
