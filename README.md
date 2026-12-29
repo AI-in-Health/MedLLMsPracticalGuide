@@ -545,6 +545,7 @@ This survey aims to provide insights into the opportunities and challenges of LL
 <!-- * Holistic Evaluation of GPT-4V for Biomedical Imaging. 2023. [paper](https://arxiv.org/pdf/2312.05256v1.pdf) -->
 
 ### Medical Agents
+* [**GitHub, 2026.12**] **Health Vietnam**: Open multilingual health reference library (15 locales: 8 live SEA editions + 7 reference gateways), 60 browser-private clinical calculators (60/60 callable via zero-auth Remote MCP & JSON API), 52 evidence-based health quizzes across 28 specialties, 134,700+ Vietnam medical & BHYT facilities, public Methodology Centers, and 5 `SKILL.md` clinical/nutrition agent skills (educational reference only, Zero-PHI, CC BY 4.0). [[code]](https://github.com/healthvietnam/healthvietnam.com) [[dataset]](https://doi.org/10.5281/zenodo.25181432)
 - [**Arxiv, 2026.6**] Patients With Personality: Realistic Patient Simulation through Controlled Diversity and Selective Disclosure. [[paper]](https://arxiv.org/abs/2606.17441) [[code]](https://github.com/mo374z/PatientsWithPersonality)
 - [**Arxiv, 2026.5**] SEMA-RAG: A Self-Evolving Multi-Agent Retrieval-Augmented Generation Framework for Medical Reasoning. [[paper]](https://arxiv.org/abs/2605.17101)
 - [**Arxiv, 2026.5**] CHI-Bench: Can AI Agents Automate End-to-End, Long-Horizon, Policy-Rich Healthcare Workflows? [[paper]](https://arxiv.org/abs/2605.16679)
