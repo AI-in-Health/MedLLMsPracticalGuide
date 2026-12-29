@@ -421,6 +421,7 @@ This survey aims to provide insights into the opportunities and challenges of LL
 * [**Arxiv, 2023.2/5**] **ChatCAD/ChatCAD+**: Interactive computer-aided diagnosis on medical image using large language models. [paper](https://arxiv.org/abs/2302.07257) [code](https://github.com/zhaozh10/ChatCAD)
 
 ### Medical Education
+* [**EMNLP, 2024**] PATIENT-Ψ: Using Large Language Models to Simulate Patients for Training Mental Health Professionals. [paper](https://arxiv.org/abs/2405.19660)
 * [**JMIR, 2023**] Large Language Models in Medical Education: Opportunities, Challenges, and Future Directions. [paper](https://mededu.jmir.org/2023/1/e48291/)
 * [**JMIR, 2023**] The Advent of Generative Language Models in Medical Education. [paper](https://mededu.jmir.org/2023/1/e48163)
 * [**Korean J Med Educ., 2023**] The impending impacts of large language models on medical education. [paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10020064/)
